@@ -1,1 +1,1 @@
-# This is my code for assignment #2a
+# This is the code for a reorder assistant for a product associated with assignment 2b, ISM3232
